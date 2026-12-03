@@ -1,0 +1,123 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Praktikum Pemrograman Web</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: 'Times New Roman', Times, serif;
+        }
+
+        body {
+            display: flex;
+            flex-direction: column;
+            min-height: 100vh;
+        }
+
+        /* Header (Atas) */
+        header {
+            background-color: #00ffff; /* Warna Cyan/Turquoise */
+            text-align: center;
+            padding: 20px 10px;
+            border-bottom: 2px solid #ccc;
+        }
+
+        header h1 {
+            font-size: 32px;
+            font-weight: bold;
+            margin-bottom: 15px;
+            color: #000;
+        }
+
+        header p {
+            font-size: 18px;
+            font-weight: bold;
+            color: #000;
+        }
+
+        /* Container untuk Sidebar & Main Content */
+        .container {
+            display: flex;
+            flex: 1;
+        }
+
+        /* Sidebar (Kiri) */
+        aside {
+            width: 200px;
+            background-color: #ffffff;
+            padding: 20px;
+            border-right: 2px solid #888;
+        }
+
+        aside ol {
+            padding-left: 20px;
+        }
+
+        aside li {
+            margin-bottom: 5px;
+        }
+
+        aside a {
+            color: #551a8b; /* Warna link ungu khas HTML klasik */
+            font-size: 16px;
+        }
+
+        /* Main Content (Kanan) */
+        main {
+            flex: 1;
+            background-color: #ffc0cb; /* Warna Pink/Merah Muda */
+            padding: 20px 30px;
+        }
+
+        main h2 {
+            font-size: 32px;
+            font-weight: bold;
+            color: #000;
+        }
+
+        /* Footer (Bawah) */
+        footer {
+            background-color: #000000;
+            color: #ffffff;
+            text-align: center;
+            padding: 12px 0;
+            font-size: 16px;
+            font-weight: bold;
+        }
+    </style>
+</head>
+<body>
+
+    <!-- Header -->
+    <header>
+        <h1>Praktikum Pemrograman Web</h1>
+        <p>Aisyah Nabila Rahmah (0110226153) - Teknik Informatika 2022</p>
+    </header>
+
+    <!-- Konten Utama -->
+    <div class="container">
+        <!-- Navigation / Sidebar -->
+        <aside>
+            <ol>
+                <li><a href="#">Praktikum 1</a></li>
+                <li><a href="#">Praktikum 2</a></li>
+            </ol>
+        </aside>
+
+        <!-- Area Isi -->
+        <main>
+            <h2>Praktikum 2</h2>
+        </main>
+    </div>
+
+    <!-- Footer -->
+    <footer>
+        Dev By Nabila &copy; 2026
+    </footer>
+
+</body>
+</html>

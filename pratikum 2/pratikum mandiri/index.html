@@ -1,0 +1,193 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Generate Link</title>
+    <style>
+        body {
+            font-family: Times New Roman, serif;
+            margin: 20px;
+            color: #000;
+        }
+
+        /* Navigation styling */
+        nav {
+            margin-bottom: 30px;
+        }
+
+        nav a {
+            color: blue;
+            text-decoration: underline;
+        }
+
+        /* Layout structure */
+        .container {
+            display: flex;
+            gap: 40px;
+            align-items: flex-start;
+        }
+
+        .left-column {
+            display: flex;
+            flex-direction: column;
+            align-items: flex-start;
+            gap: 15px;
+            width: 200px;
+        }
+
+        .left-column img {
+            width: 100%;
+            height: auto;
+        }
+
+        .right-column {
+            display: flex;
+            flex-direction: column;
+            gap: 12px;
+        }
+
+        /* Form elements styling */
+        .form-group {
+            display: flex;
+            align-items: center;
+            gap: 5px;
+        }
+
+        .form-group label {
+            white-space: nowrap;
+        }
+
+        input[type="text"], select, textarea {
+            font-family: inherit;
+            font-size: 14px;
+            padding: 2px 4px;
+        }
+
+        textarea {
+            width: 250px;
+            height: 80px;
+            resize: both;
+        }
+
+        .note {
+            font-size: 11px;
+            font-style: italic;
+            margin-top: -5px;
+            margin-bottom: 5px;
+        }
+
+        .checkbox-group {
+            display: flex;
+            flex-direction: column;
+            gap: 5px;
+            margin: 5px 0;
+        }
+
+        .checkbox-item {
+            display: flex;
+            align-items: center;
+            gap: 5px;
+        }
+
+        button {
+            padding: 2px 8px;
+            font-family: inherit;
+            font-size: 13px;
+            cursor: pointer;
+        }
+    </style>
+</head>
+<body>
+
+    <!-- Navigation Menu -->
+    <nav>
+        <a href="#">Home</a> | 
+        <a href="#">Generate Link</a> | 
+        <a href="#">Transaction History</a> | 
+        <a href="#">Policy</a> | 
+        <a href="#">Logout</a>
+    </nav>
+
+    <!-- Main Content -->
+    <div class="container">
+        <!-- Left Side: Image Upload -->
+        <div class="left-column">
+            <img src="/pratikum 2/foto laptop/foto laptop - Pencarian Google.html" alt="Laptop Preview">
+            <input type="file" id="file-upload">
+        </div>
+
+        <!-- Right Side: Form -->
+        <div class="right-column">
+            <div class="form-group">
+                <label for="title">Title Here :</label>
+                <input type="text" id="title" value="MacBook Air £800" size="30">
+            </div>
+
+            <div class="form-group" style="align-items: flex-start;">
+                <label for="description">Description :</label>
+                <textarea id="description">Year : 2009
+
+Model :
+
+Condition :</textarea>
+            </div>
+
+            <div class="form-group">
+                <label for="account-number">Account Number :</label>
+                <input type="text" id="account-number" value="123-456-789-0" size="30">
+            </div>
+
+            <div class="form-group">
+                <label for="bank">Bank :</label>
+                <select id="bank">
+                    <option value="HSBC" selected>HSBC</option>
+                    <option value="Barclays">Barclays</option>
+                    <option value="Lloyds">Lloyds</option>
+                </select>
+            </div>
+
+            <div class="form-group">
+                <label for="account-holder">Account Holder :</label>
+                <input type="text" id="account-holder" value="Name Here" size="28">
+            </div>
+
+            <div class="form-group">
+                <label for="transaction">Transaction :</label>
+                <input type="text" id="transaction" value="1" size="15">
+            </div>
+            <div class="note">
+                * if the transaction is for 3 person, choose 3 from the drop-down list
+            </div>
+
+            <!-- Checkboxes -->
+            <div class="checkbox-group">
+                <div class="checkbox-item">
+                    <input type="checkbox" id="send-mobile" checked>
+                    <label for="send-mobile">Send to Mobile Phone</label>
+                </div>
+                <div class="checkbox-item">
+                    <input type="checkbox" id="send-email" checked>
+                    <label for="send-email">Send to Email</label>
+                </div>
+            </div>
+
+            <div class="form-group">
+                <label for="mobile-numbers">Send to Mobile Phone :</label>
+                <input type="text" id="mobile-numbers" value="1234567890, 1234567891" size="35">
+            </div>
+
+            <div class="form-group">
+                <label for="emails">Send to Email :</label>
+                <input type="text" id="emails" value="mfmm2g13@soton.ac.uk, fys_06@yahoo.com" size="35">
+            </div>
+
+            <br>
+            <div>
+                <button type="button">Generate Nabr Link</button>
+            </div>
+        </div>
+    </div>
+
+</body>
+</html>
